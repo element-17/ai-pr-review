@@ -18,7 +18,40 @@
 ![Playwright](https://img.shields.io/badge/E2E-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Docker](https://img.shields.io/badge/Deploy-Docker%20%2B%20Nginx-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+<br /><br />
+
+<img src="docs/assets/pr-demo.gif" alt="AI PR Review 核心流程演示：评审总览、风险问题、行级 Diff 定位与数据分析" width="96%" />
+
+<sub>核心流程演示：PR 分层评审总览 → 风险问题证据核验 → 交互式代码 Diff 精准定位 → ECharts 数据分析看板</sub>
+
 </div>
+
+---
+
+## 界面预览
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/pr-overview.png" alt="PR 评审总览与风险分布" width="100%" /><br />
+      <sub><b>评审总览</b> · 分层变更摘要、风险等级分布与人工确认进度</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/pr-issues-diff.png" alt="风险问题清单与置信度" width="100%" /><br />
+      <sub><b>风险问题详情</b> · 置信度评分、触发条件说明与一键跳转 Diff</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/pr-diff.png" alt="交互式代码 Diff 行内风险标注" width="100%" /><br />
+      <sub><b>交互式代码 Diff</b> · 虚拟滚动高亮视图与防幻觉行级内联告警</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/pr-analytics.png" alt="ECharts 评审数据分析看板" width="100%" /><br />
+      <sub><b>数据分析看板</b> · ECharts 评审活跃节奏、任务状态占比与耗时趋势</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
